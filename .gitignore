@@ -1,0 +1,25 @@
+# Credentials — never commit
+.env
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Runtime outputs (regenerate locally)
+*.log
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
